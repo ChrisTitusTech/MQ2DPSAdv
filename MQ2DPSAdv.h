@@ -85,6 +85,7 @@ void DisplayHelp(const char* hTemp);
 
 class DPSMob {
 public:
+	~DPSMob();
 	class DPSEntry {
 	public:
 		char Name[64];
